@@ -1,1 +1,1 @@
-[{"name":"1-ring-run.jpg","query":"?demo=1"},{"name":"2-takeoff.jpg","query":"?demo=2"},{"name":"3-cockpit-landing.jpg","query":"?demo=3"},{"name":"4-valley-bank.jpg","query":"?demo=4"}]
+[{"name":"1-cover.jpg","query":"?shot=ring"},{"name":"2-title.jpg","query":"?shot=start"},{"name":"3-cockpit.jpg","query":"?shot=cockpit"},{"name":"4-landing.jpg","query":"?shot=end"}]
